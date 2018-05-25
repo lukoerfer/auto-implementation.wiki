@@ -31,22 +31,6 @@ The implementation class name and package may be modified as well as the code bl
 * **voidMethods** - one from the `Statement` enum, defaults to `Statement.DEFAULT`
 * **valueMethods** - one from the `Statement` enum, defaults to `Statement.DEFAULT`
 * **objectMethods** - one from the `Statement` enum, defaults to `Statement.DEFAULT`
-
-### Class name
-
-
-
-### Package name
-
-By default, the implementation class will be put into the same package as the annotated element. Using the **packageName** parameter, you can modify the target package. Either specify an absolute package name or pass a format string with `%s` as placeholder for the package name of the annotated element (for relative package names):
-
-    @Implementation(packageName="%s.implementation")
-    // "com.test.interfaces" => "com.test.interfaces.implementation"
-    
-You can use hyphens (`-`) as package components to walk back in the package tree:
-
-    @Implementation(packageName="%s.-.implementation")
-    // "com.test.interfaces" => "com.test.implementation"
     
 ### Method code blocks
 
