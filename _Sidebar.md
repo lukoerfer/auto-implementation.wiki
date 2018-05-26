@@ -1,5 +1,7 @@
 ### [[Home]]
 
+### [[Download]]
+
 ### [[Usage]]
 
 ### [[Configuration]]
