@@ -4,7 +4,7 @@
 
 ### [[Usage]]
 
-### [[Configuration]]
+### [[Parameters]]
 
 * [[Class name]]
 
