@@ -10,4 +10,4 @@
 
 * [[Package name]]
 
-* [[Method statements]]
+* [[Method implementation]]
