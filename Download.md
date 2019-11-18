@@ -1,7 +1,9 @@
 The *implementations* annotation processor is available via [JCenter](https://bintray.com/lukoerfer/maven-release-remote/de.lukaskoerfer.implementations). Just add the following lines to the `dependencies` block of your `build.gradle` file:
 
-    implementation 'de.lukaskoerfer.implementations:annotations:0.1'
-    annotationProcessor 'de.lukaskoerfer.implementations:processor:0.1'
+``` gradle
+implementation 'de.lukaskoerfer.implementations:annotations:0.1'
+annotationProcessor 'de.lukaskoerfer.implementations:processor:0.1'
+```
 
 For the usage with an IDE, we suggest using the [gradle-apt-plugin](https://github.com/tbroyer/gradle-apt-plugin).
 
